@@ -1,15 +1,20 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
+
 ## DATE:03/10/2026
+
 ## AIM:
+
 To create a 3D model from given orthographic projection.
 
 ## REQUIREMENTS:
+
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+
 1.	Open new file and then select sketch icon.
 2.	Select the plane for sketching. 
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
@@ -26,9 +31,12 @@ To create a 3D model from given orthographic projection.
 ![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
 ## INPUT:
+
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+
 <img width="1047" height="717" alt="image" src="https://github.com/user-attachments/assets/8676cdc9-95a3-490b-b331-f1026fb98491" />
 ## RESULT:
+
 Thus, 3D model is created from orthographic projection.
